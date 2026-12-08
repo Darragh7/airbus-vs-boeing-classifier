@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.keras
+*.h5
+*.joblib
+*.pkl
+data/*
+!data/README.md
+models/*
+!models/.gitkeep
